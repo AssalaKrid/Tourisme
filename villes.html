@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Tunisie Tourism</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-sun text-warning"></i>
+                <span class="brand-text">Tunisie Tourism</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="villes.html">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hotels.html">Hôtels</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galerie.html">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="historique.html">
+                            <i class="fas fa-history"></i> Historique
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-login" href="login.html">
+                            <i class="fas fa-user"></i> Connexion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Destinations Tunisiennes</h1>
+            <p class="page-subtitle">Explorez les plus belles villes et sites de Tunisie</p>
+            
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations-section py-5">
+        <div class="container">
+            <!-- Villes Cards -->
+            <div class="row g-4">
+                <!-- Tunis -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="Souk.jpg" alt="Tunis">
+                            <div class="city-badge">Capitale</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Tunis</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Nord de la Tunisie
+                            </p>
+                            <p class="city-description">
+                                Capitale cosmopolite mêlant histoire millénaire et modernité. La médina de Tunis, classée UNESCO, offre un voyage dans le temps.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-landmark"></i> Médina UNESCO</span>
+                                <span class="highlight-tag"><i class="fas fa-mosque"></i> Mosquée Zitouna</span>
+                                <span class="highlight-tag"><i class="fas fa-store"></i> Souks authentiques</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidi Bou Saïd -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="sidibsaid.png" alt="Sidi Bou Saïd">
+                            <div class="city-badge">Pittoresque</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Sidi Bou Saïd</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Côte Nord
+                            </p>
+                            <p class="city-description">
+                                Village perché sur une falaise, célèbre pour ses maisons blanches et bleues, ses portes ornées et ses vues panoramiques sur la Méditerranée.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-palette"></i> Architecture unique</span>
+                                <span class="highlight-tag"><i class="fas fa-coffee"></i> Cafés traditionnels</span>
+                                <span class="highlight-tag"><i class="fas fa-camera"></i> Vue mer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carthage -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="banlieux.jpg" alt="Carthage">
+                            <div class="city-badge">Historique</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Carthage</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Banlieue de Tunis
+                            </p>
+                            <p class="city-description">
+                                Site archéologique majeur abritant les vestiges de la puissante cité punique fondée au IXe siècle av. J.-C.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-monument"></i> Ruines romaines</span>
+                                <span class="highlight-tag"><i class="fas fa-globe"></i> UNESCO</span>
+                                <span class="highlight-tag"><i class="fas fa-theater-masks"></i> Amphithéâtre</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hammamet -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="ham.jfif.jpg" alt="Hammamet">
+                            <div class="city-badge">Balnéaire</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Hammamet</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Cap Bon
+                            </p>
+                            <p class="city-description">
+                                Première station balnéaire de Tunisie, réputée pour ses plages de sable fin, sa médina fortifiée et ses complexes hôteliers de luxe.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-umbrella-beach"></i> Plages dorées</span>
+                                <span class="highlight-tag"><i class="fas fa-fort-awesome"></i> Médina fortifiée</span>
+                                <span class="highlight-tag"><i class="fas fa-spa"></i> Thalasso</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sousse -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="sousse.jfif.jpg" alt="Sousse">
+                            <div class="city-badge">Perle du Sahel</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Sousse</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Sahel Tunisien
+                            </p>
+                            <p class="city-description">
+                                Ville portuaire dynamique avec une médina UNESCO, des plages magnifiques et une vie nocturne animée.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-shield-alt"></i> Ribat fortifié</span>
+                                <span class="highlight-tag"><i class="fas fa-umbrella-beach"></i> Port El Kantaoui</span>
+                                <span class="highlight-tag"><i class="fas fa-music"></i> Vie nocturne</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Djerba -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="djerbaa.jfif.jpg" alt="Djerba">
+                            <div class="city-badge">Île</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Djerba</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Sud-Est, Île
+                            </p>
+                            <p class="city-description">
+                                L'île aux mille palmiers, paradis balnéaire aux plages immaculées et à la culture berbère préservée.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-water"></i> Plages paradisiaques</span>
+                                <span class="highlight-tag"><i class="fas fa-fish"></i> Pêche traditionnelle</span>
+                                <span class="highlight-tag"><i class="fas fa-sun"></i> Climat doux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tozeur -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="tozeur.jfif.jpg" alt="Tozeur">
+                            <div class="city-badge">Oasis</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Tozeur</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Sud-Ouest
+                            </p>
+                            <p class="city-description">
+                                Porte du désert, Tozeur séduit par sa palmeraie luxuriante, ses décors de cinéma et ses paysages lunaires.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-tree"></i> Palmeraie</span>
+                                <span class="highlight-tag"><i class="fas fa-film"></i> Star Wars</span>
+                                <span class="highlight-tag"><i class="fas fa-moon"></i> Chott el-Jérid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Douz -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="douz (1).jpg" alt="Douz">
+                            <div class="city-badge">Désert</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Douz</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Grand Sud
+                            </p>
+                            <p class="city-description">
+                                Porte du Sahara, point de départ idéal pour les excursions dans les dunes dorées et les méharées traditionnelles.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-mountain"></i> Dunes du Sahara</span>
+                                <span class="highlight-tag"><i class="fas fa-horse-head"></i> Méharées</span>
+                                <span class="highlight-tag"><i class="fas fa-campground"></i> Bivouac</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kairouan -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="city-card">
+                        <div class="city-image">
+                            <img src="kairouan.jfif.jpg" alt="Kairouan">
+                            <div class="city-badge">Sainte</div>
+                        </div>
+                        <div class="city-content">
+                            <h3 class="city-name">Kairouan</h3>
+                            <p class="city-location">
+                                <i class="fas fa-map-marker-alt"></i> Centre
+                            </p>
+                            <p class="city-description">
+                                Ville sainte de l'Islam, quatrième lieu saint après La Mecque, Médine et Jérusalem. Patrimoine mondial UNESCO.
+                            </p>
+                            <div class="city-highlights">
+                                <span class="highlight-tag"><i class="fas fa-mosque"></i> Grande Mosquée</span>
+                                <span class="highlight-tag"><i class="fas fa-scroll"></i> Médina historique</span>
+                                <span class="highlight-tag"><i class="fas fa-water"></i> Bassins aghlabides</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-sun text-warning"></i> Tunisie Tourism
+                    </h5>
+                    <p class="footer-text">Votre guide complet pour découvrir les merveilles de la Tunisie. Des plages aux déserts, des médinas aux sites archéologiques.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Navigation</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="villes.html">Destinations</a></li>
+                        <li><a href="hotels.html">Hôtels</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Destinations Populaires</h5>
+                    <ul class="footer-links">
+                        <li><a href="villes.html">Tunis</a></li>
+                        <li><a href="villes.html">Sidi Bou Saïd</a></li>
+                        <li><a href="villes.html">Djerba</a></li>
+                        <li><a href="villes.html">Hammamet</a></li>
+                        <li><a href="villes.html">Sousse</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +216 44 440 100</li>
+                        <li><i class="fas fa-envelope"></i> info@tunisietourism.tn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sahloul, Sousse</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="text-center">
+                <p class="footer-copyright">© 2025 Tunisie Tourism. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

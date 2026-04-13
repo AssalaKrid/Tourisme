@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historique - Tunisie Tourism</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-sun text-warning"></i>
+                <span class="brand-text">Tunisie Tourism</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="villes.html">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hotels.html">Hôtels</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galerie.html">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="historique.html">
+                            <i class="fas fa-history"></i> Historique
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-login" href="login.html">
+                            <i class="fas fa-user"></i> Connexion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Mon Historique</h1>
+            <p class="page-subtitle">Retrouvez vos réservations et favoris</p>
+        </div>
+    </section>
+
+    <!-- Ajout d'un overlay pour utilisateur non connecté -->
+    <div id="authOverlay" class="auth-overlay" style="display: none;">
+        <div class="auth-overlay-content">
+            <i class="fas fa-lock fa-3x mb-3 text-primary"></i>
+            <h3>Accès restreint</h3>
+            <p>Vous devez être connecté pour accéder à votre historique.</p>
+            <a href="login.html" class="btn btn-primary btn-lg">
+                <i class="fas fa-sign-in-alt"></i> Se connecter
+            </a>
+        </div>
+    </div>
+
+    <!-- Historique Section -->
+    <section class="historique-section py-5">
+        <div class="container">
+            <!-- Tabs Navigation -->
+            <ul class="nav nav-pills mb-4 justify-content-center" id="historiqueTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="reservations-tab" data-bs-toggle="pill" data-bs-target="#reservations" type="button">
+                        <i class="fas fa-calendar-check"></i> Réservations
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="favoris-hotels-tab" data-bs-toggle="pill" data-bs-target="#favoris-hotels" type="button">
+                        <i class="fas fa-hotel"></i> Hôtels Favoris
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="favoris-images-tab" data-bs-toggle="pill" data-bs-target="#favoris-images" type="button">
+                        <i class="fas fa-images"></i> Images Favorites
+                    </button>
+                </li>
+            </ul>
+
+            <!-- Tabs Content -->
+            <div class="tab-content" id="historiqueTabsContent">
+                <!-- Réservations Tab -->
+                <div class="tab-pane fade show active" id="reservations">
+                    <div class="row">
+                        <div class="col-12">
+                            <h4 class="mb-4">Mes Réservations</h4>
+                            <div id="reservationsList">
+                                <!-- Les réservations seront générées ici par JavaScript -->
+                            </div>
+                            <div id="noReservations" class="text-center py-5">
+                                <i class="fas fa-calendar-times fa-3x text-muted mb-3"></i>
+                                <h5>Aucune réservation</h5>
+                                <p class="text-muted">Vous n'avez pas encore effectué de réservation.</p>
+                                <a href="hotels.html" class="btn btn-primary">
+                                    <i class="fas fa-search"></i> Trouver un hôtel
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hôtels Favoris Tab -->
+                <div class="tab-pane fade" id="favoris-hotels">
+                    <div class="row">
+                        <div class="col-12">
+                            <h4 class="mb-4">Mes Hôtels Favoris</h4>
+                            <div id="favoritesHotelsList" class="row g-4">
+                                <!-- Les hôtels favoris seront générés ici par JavaScript -->
+                            </div>
+                            <div id="noFavoritesHotels" class="text-center py-5">
+                                <i class="fas fa-heart-broken fa-3x text-muted mb-3"></i>
+                                <h5>Aucun hôtel favori</h5>
+                                <p class="text-muted">Vous n'avez pas encore ajouté d'hôtels à vos favoris.</p>
+                                <a href="hotels.html" class="btn btn-primary">
+                                    <i class="fas fa-hotel"></i> Découvrir les hôtels
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Images Favorites Tab -->
+                <div class="tab-pane fade" id="favoris-images">
+                    <div class="row">
+                        <div class="col-12">
+                            <h4 class="mb-4">Mes Images Favorites</h4>
+                            <div id="favoritesImagesList" class="gallery-grid">
+                                <!-- Les images favorites seront générées ici par JavaScript -->
+                            </div>
+                            <div id="noFavoritesImages" class="text-center py-5">
+                                <i class="fas fa-image fa-3x text-muted mb-3"></i>
+                                <h5>Aucune image favorite</h5>
+                                <p class="text-muted">Vous n'avez pas encore ajouté d'images à vos favoris.</p>
+                                <a href="galerie.html" class="btn btn-primary">
+                                    <i class="fas fa-camera"></i> Voir la galerie
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-sun text-warning"></i> Tunisie Tourism
+                    </h5>
+                    <p class="footer-text">Votre guide complet pour découvrir les merveilles de la Tunisie. Des plages aux déserts, des médinas aux sites archéologiques.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Navigation</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="villes.html">Destinations</a></li>
+                        <li><a href="hotels.html">Hôtels</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Destinations Populaires</h5>
+                    <ul class="footer-links">
+                        <li><a href="villes.html">Tunis</a></li>
+                        <li><a href="villes.html">Sidi Bou Saïd</a></li>
+                        <li><a href="villes.html">Djerba</a></li>
+                        <li><a href="villes.html">Hammamet</a></li>
+                        <li><a href="villes.html">Sousse</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +216 44 440 100</li>
+                        <li><i class="fas fa-envelope"></i> info@tunisietourism.tn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sahloul, Sousse</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="text-center">
+                <p class="footer-copyright">© 2025 Tunisie Tourism. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Tunisie Tourism</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-sun text-warning"></i>
+                <span class="brand-text">Tunisie Tourism</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="villes.html">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hotels.html">Hôtels</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galerie.html">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-login active" href="login.html">
+                            <i class="fas fa-history"></i> Historique
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-login active" href="login.html">
+                            <i class="fas fa-user"></i> Connexion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login/Register Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="auth-wrapper">
+                        <div class="row g-0">
+                            <!-- Image Side -->
+                            <div class="col-lg-6 d-none d-lg-block">
+                                <div class="auth-image">
+                                    <div class="auth-overlay">
+                                        <h2>Bienvenue sur Tunisie Tourism</h2>
+                                        <p>Découvrez les merveilles de la Tunisie</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Forms Side -->
+                            <div class="col-lg-6">
+                                <div class="auth-forms">
+                                    <!-- Login Form -->
+                                    <div id="loginForm" class="auth-form">
+                                        <h3 class="auth-title">Connexion</h3>
+                                        <p class="auth-subtitle">Connectez-vous à votre compte</p>
+
+                                        <form id="loginFormElement" novalidate>
+                                            <div class="mb-3">
+                                                <label for="loginEmail" class="form-label">Email</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                    <input type="email" class="form-control" id="loginEmail" 
+                                                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                                           required>
+                                                </div>
+                                                <div class="invalid-feedback">
+                                                    Veuillez entrer une adresse email valide.
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="loginPassword" class="form-label">Mot de passe</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                    <input type="password" class="form-control" id="loginPassword" 
+                                                           minlength="6" required>
+                                                </div>
+                                                <div class="invalid-feedback">
+                                                    Le mot de passe doit contenir au moins 6 caractères.
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3 form-check">
+                                                <input type="checkbox" class="form-check-input" id="rememberMe">
+                                                <label class="form-check-label" for="rememberMe">
+                                                    Se souvenir de moi
+                                                </label>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-primary w-100 mb-3">
+                                                <i class="fas fa-sign-in-alt"></i> Se connecter
+                                            </button>
+
+                                            <div class="text-center">
+                                                <a href="#" class="text-muted small">Mot de passe oublié ?</a>
+                                            </div>
+                                        </form>
+                                        <div class="text-center mt-4">
+                                            <p class="mb-0">Pas encore de compte ? 
+                                                <a href="#" class="text-primary fw-bold" onclick="switchToRegister(event)">Inscrivez-vous</a>
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Register Form -->
+                                    <div id="registerForm" class="auth-form" style="display: none;">
+                                        <h3 class="auth-title">Inscription</h3>
+                                        <p class="auth-subtitle">Créez votre compte gratuitement</p>
+
+                                        <form id="registerFormElement" novalidate>
+                                            <div class="row g-3">
+                                                <div class="col-md-6">
+                                                    <label for="registerFirstName" class="form-label">Prénom</label>
+                                                    <input type="text" class="form-control" id="registerFirstName" required>
+                                                    <div class="invalid-feedback">
+                                                        Prénom requis.
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label for="registerLastName" class="form-label">Nom</label>
+                                                    <input type="text" class="form-control" id="registerLastName" required>
+                                                    <div class="invalid-feedback">
+                                                        Nom requis.
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="registerEmail" class="form-label">Email</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                    <input type="email" class="form-control" id="registerEmail" 
+                                                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                                           required>
+                                                </div>
+                                                <div class="invalid-feedback">
+                                                    Email valide requis.
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="registerPhone" class="form-label">Téléphone</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                                                    <input type="tel" class="form-control" id="registerPhone"
+                                                           pattern="[0-9]{8}" 
+                                                           placeholder="Ex: 12345678">
+                                                </div>
+                                                <div class="invalid-feedback">
+                                                    Veuillez entrer un numéro de téléphone valide (8 chiffres).
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="registerPassword" class="form-label">Mot de passe</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                    <input type="password" class="form-control" id="registerPassword" required minlength="6">
+                                                </div>
+                                                <div class="invalid-feedback">
+                                                    Minimum 6 caractères requis.
+                                                </div>
+                                                <small class="text-muted">Minimum 6 caractères</small>
+                                                <div class="mt-2">
+                                                    <div class="progress" style="height: 5px;">
+                                                        <div id="passwordStrength" class="progress-bar" role="progressbar" style="width: 0%"></div>
+                                                    </div>
+                                                    <small id="passwordStrengthText" class="text-muted"></small>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="registerConfirmPassword" class="form-label">Confirmer le mot de passe</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                    <input type="password" class="form-control" id="registerConfirmPassword" required>
+                                                </div>
+                                                <div class="invalid-feedback">
+                                                    Les mots de passe ne correspondent pas.
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-3 form-check">
+                                                <input type="checkbox" class="form-check-input" id="agreeTermsRegister" required>
+                                                <label class="form-check-label" for="agreeTermsRegister">
+                                                    J'accepte les <a href="#">conditions d'utilisation</a>
+                                                </label>
+                                                <div class="invalid-feedback">
+                                                    Vous devez accepter les conditions.
+                                                </div>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-primary w-100 mb-3">
+                                                <i class="fas fa-user-plus"></i> S'inscrire
+                                            </button>
+                                        </form>
+
+                                        <div class="text-center mt-4">
+                                            <p class="mb-0">Vous avez déjà un compte ? 
+                                                <a href="#" class="text-primary fw-bold" onclick="switchToLogin(event)">Connectez-vous</a>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-sun text-warning"></i> Tunisie Tourism
+                    </h5>
+                    <p class="footer-text">Votre guide complet pour découvrir les merveilles de la Tunisie. Des plages aux déserts, des médinas aux sites archéologiques.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Navigation</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="villes.html">Destinations</a></li>
+                        <li><a href="hotels.html">Hôtels</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Destinations Populaires</h5>
+                    <ul class="footer-links">
+                        <li><a href="villes.html">Tunis</a></li>
+                        <li><a href="villes.html">Sidi Bou Saïd</a></li>
+                        <li><a href="villes.html">Djerba</a></li>
+                        <li><a href="villes.html">Hammamet</a></li>
+                        <li><a href="villes.html">Sousse</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +216 44 440 100</li>
+                        <li><i class="fas fa-envelope"></i> info@tunisietourism.tn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sahloul, Sousse</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="text-center">
+                <p class="footer-copyright">© 2025 Tunisie Tourism. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Tunisie Tourism</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-sun text-warning"></i>
+                <span class="brand-text">Tunisie Tourism</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="villes.html">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hotels.html">Hôtels</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="galerie.html">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="historique.html">
+                            <i class="fas fa-history"></i> Historique
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-login" href="login.html">
+                            <i class="fas fa-user"></i> Connexion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Galerie Photos</h1>
+            <p class="page-subtitle">Découvrez la beauté de la Tunisie en images</p>
+        </div>
+    </section>
+
+    <!-- Filtres Galerie -->
+    <section class="gallery-filters py-4 bg-light">
+        <div class="container">
+            <div class="text-center">
+                <button class="btn btn-filter active" data-filter="all">
+                    <i class="fas fa-th"></i> Tout
+                </button>
+                <button class="btn btn-filter" data-filter="plages">
+                    <i class="fas fa-umbrella-beach"></i> Plages
+                </button>
+                <button class="btn btn-filter" data-filter="desert">
+                    <i class="fas fa-mountain"></i> Désert
+                </button>
+                <button class="btn btn-filter" data-filter="medinas">
+                    <i class="fas fa-mosque"></i> Médinas
+                </button>
+                <button class="btn btn-filter" data-filter="architecture">
+                    <i class="fas fa-building"></i> Architecture
+                </button>
+                <button class="btn btn-filter" data-filter="nature">
+                    <i class="fas fa-tree"></i> Nature
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section class="gallery-section py-5">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Plages -->
+                <div class="gallery-item" data-category="plages">
+                    <img src="plhamem.jfif" alt="Plage de Hammamet">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Plage de Hammamet</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Hammamet</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="plage-hammamet" data-title="Plage de Hammamet" data-category="plages" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="plages">
+                    <img src="Plage-Djerba.webp" alt="Plage de Djerba">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Plage de Djerba</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Djerba</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="plage-djerba" data-title="Plage de Djerba" data-category="plages" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="plages">
+                    <img src="plage-boujaafar.jpg" alt="Plage de Sousse">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Plage de Sousse</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Sousse</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="plage-sousse" data-title="Plage de Sousse" data-category="plages" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Désert -->
+                <div class="gallery-item" data-category="desert">
+                    <img src="Dunes-du-Sahara.webp" alt="Dunes du Sahara">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Dunes du Sahara</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Douz</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="dunes-sahara" data-title="Dunes du Sahara" data-category="desert" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="desert">
+                    <img src="chott-el-jerid.jpg" alt="Chott el-Jérid">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Chott el-Jérid</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Tozeur</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="chott-jerid" data-title="Chott el-Jérid" data-category="desert" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="desert">
+                    <img src="ksar-ghilane.jfif" alt="Ksar Ghilane">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Ksar Ghilane</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Grand Sud</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="ksar-ghilane" data-title="Ksar Ghilane" data-category="desert" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Médinas -->
+                <div class="gallery-item" data-category="medinas">
+                    <img src="medina.jfif" alt="Médina de Tunis">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Médina de Tunis</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Tunis</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="medina-tunis" data-title="Médina de Tunis" data-category="medinas" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="medinas">
+                    <img src="mosq-kai.jfif" alt="Kairouan">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Mosquée de Kairouan</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Kairouan</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="mosquee-kairouan" data-title="Mosquée de Kairouan" data-category="medinas" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="medinas">
+                    <img src="medsousse.jfif" alt="Médina de Sousse">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Médina de Sousse</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Sousse</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="medina-sousse" data-title="Médina de Sousse" data-category="medinas" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architecture -->
+                <div class="gallery-item" data-category="architecture">
+                    <img src="sid.jfif" alt="Sidi Bou Saïd">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Sidi Bou Saïd</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Sidi Bou Saïd</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="sidi-bou-said" data-title="Sidi Bou Saïd" data-category="architecture" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <img src="roman-ruins-carthage.png" alt="Carthage">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Ruines de Carthage</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Carthage</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="ruines-carthage" data-title="Ruines de Carthage" data-category="architecture" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <img src="jem.jfif" alt="El Djem">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Amphithéâtre d'El jem</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> El Djem</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="amphitheatre-eldjem" data-title="Amphithéâtre d'El Djem" data-category="architecture" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nature -->
+                <div class="gallery-item" data-category="nature">
+                    <img src="pal-toz.jfif" alt="Palmeraie de Tozeur">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Palmeraie de Tozeur</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Tozeur</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="palmeraie-tozeur" data-title="Palmeraie de Tozeur" data-category="nature" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="cap-bon.webp" alt="Cap Bon">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Cap Bon</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Cap Bon</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="cap-bon" data-title="Cap Bon" data-category="nature" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="ichkeul.webp" alt="Lac Ichkeul">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Lac Ichkeul</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Bizerte</p>
+                            <button class="btn btn-sm btn-light favorite-btn" data-image-id="lac-ichkeul" data-title="Lac Ichkeul" data-category="nature" onclick="toggleImageFavorite(this)">
+                                <i class="far fa-heart"></i> Favoris
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-sun text-warning"></i> Tunisie Tourism
+                    </h5>
+                    <p class="footer-text">Votre guide complet pour découvrir les merveilles de la Tunisie. Des plages aux déserts, des médinas aux sites archéologiques.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Navigation</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="villes.html">Destinations</a></li>
+                        <li><a href="hotels.html">Hôtels</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Destinations Populaires</h5>
+                    <ul class="footer-links">
+                        <li><a href="villes.html">Tunis</a></li>
+                        <li><a href="villes.html">Sidi Bou Saïd</a></li>
+                        <li><a href="villes.html">Djerba</a></li>
+                        <li><a href="villes.html">Hammamet</a></li>
+                        <li><a href="villes.html">Sousse</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +216 44 440 100</li>
+                        <li><i class="fas fa-envelope"></i> info@tunisietourism.tn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sahloul, Sousse</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="text-center">
+                <p class="footer-copyright">© 2025 Tunisie Tourism. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
